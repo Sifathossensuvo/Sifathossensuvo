@@ -62,6 +62,8 @@ Long term: a highly skilled developer first, a founder next.
 
 <img src="assets/h-dojo.svg" width="100%" alt="Dojo rules">
 
+<div align="center">
+
 | Rule | What it means |
 |---|---|
 | **Premium or nothing** | Dark themes, emerald, navy and gold, smooth motion. Never generic, never cartoonish. |
@@ -69,7 +71,11 @@ Long term: a highly skilled developer first, a founder next.
 | **Readable code** | Code someone else can understand at 2 a.m. |
 | **Honest feedback** | A real "this won't work" beats a comfortable "great idea". |
 
+</div>
+
 <img src="assets/h-missions.svg" width="100%" alt="Active missions">
+
+<div align="center">
 
 | Status | Mission |
 |---|---|
@@ -78,6 +84,8 @@ Long term: a highly skilled developer first, a founder next.
 | Growing | ERROR MAN on YouTube |
 | Planning | Error Otaku, the anime channel |
 | Always | Exploring new tech and automation |
+
+</div>
 
 <img src="assets/h-vision.svg" width="100%" alt="Vision">
 
